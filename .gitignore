@@ -1,0 +1,5 @@
+churn_prediction/venv/
+__pycache__/
+*.pyc
+.DS_Store
+.streamlit/
