@@ -427,7 +427,7 @@ elif app_mode == "Churn Risk Calculator":
                 marker_color='#4fc3f7'
             ))
             fig_comp.update_layout(
-                bmode='group',
+                barmode='group',
                 plot_bgcolor="rgba(0,0,0,0)",
                 paper_bgcolor="rgba(0,0,0,0)",
                 font_color="#e6e6fa",
